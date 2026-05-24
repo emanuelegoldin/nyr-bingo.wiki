@@ -1,5 +1,5 @@
 ## Content
 
-- [Overview](Project%20Strcture.md)
-- [Launch the Application](Launch%20Application.md)
+- [Overview](https://github.com/emanuelegoldin/nyr-bingo/wiki/Project-Strcture)
+- [Launch the Application](https://github.com/emanuelegoldin/nyr-bingo/wiki/Launch-Application.md)
 - [Guidelines](Guidelines.md)
